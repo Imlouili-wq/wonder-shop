@@ -1,1 +1,1 @@
-{"name": "Лавка чудес", "short_name": "Лавка чудес", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#201b2d", "theme_color": "#201b2d", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "\u041b\u0430\u0432\u043a\u0430 \u0447\u0443\u0434\u0435\u0441", "short_name": "\u041b\u0430\u0432\u043a\u0430 \u0447\u0443\u0434\u0435\u0441", "start_url": "./", "display": "standalone", "background_color": "#392317", "theme_color": "#392317"}
